@@ -197,15 +197,16 @@ h1,h2,h3{font-family:var(--ser);font-weight:400;margin:0;text-wrap:balance;lette
 /* 4 · la pregunta */
 .seccion h2{font-size:150px;width:1400px}
 
-/* 5 · ejercicio final */
-.ejercicio h2{line-height:.98}
-.ejercicio .cuna-filete{top:520px}
-.ejercicio .remate{top:560px;width:500px;font-size:36px}
-.ejercicio ol{top:150px;left:680px}
+/* 7 · ejercicio final: una palabra, un sorbo */
+.ejercicio h2{font-size:108px;line-height:1.04;width:690px;white-space:nowrap}
+.ejercicio .cuna-filete{top:470px}
+.ejercicio .remate{top:510px;width:500px;font-size:34px}
+.ejercicio ol{top:150px;left:700px}
 .ejercicio li{grid-template-columns:84px 1fr;padding:34px 0 38px}
-.ejercicio li h3{font-size:50px}
-.ejercicio li p{font-size:26px;margin-top:12px}
-.ejercicio li em{font-size:30px;color:var(--oro-claro)}
+.ejercicio li small{display:block;font:400 18px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--oro-claro);margin-bottom:12px}
+.ejercicio li h3{font-size:54px}
+.ejercicio li p{margin-top:10px}
+.ejercicio li em{font-size:32px;color:#E6E6E6}
 
 /* sin JavaScript (Vista rápida, vistas previas): todas las láminas una debajo de otra */
 html:not(.js) body{overflow:auto;display:block;height:auto}
@@ -339,19 +340,19 @@ html:not(.js) .mando{display:none}
   </div>
 </section>
 
-<!-- 7 · ejercicio final -->
-<section class="lamina oscura ejercicio" aria-label="Ejercicio final">
+<!-- 7 · ejercicio final: una palabra, un sorbo -->
+<section class="lamina oscura ejercicio" aria-label="Ejercicio final: una palabra, un sorbo">
   <div class="caja">
     <div class="cabecera"></div>
     <div class="corrida"><span>Mi historia es mi oro</span><span class="folio"></span></div>
-    <p class="etiqueta eyebrow" style="margin:0">Para cerrar el año</p>
-    <h2>Ejercicio<br>final</h2>
+    <p class="etiqueta eyebrow" style="margin:0">Ejercicio final</p>
+    <h2>Una palabra,<br>un sorbo</h2>
     <div class="cuna-filete"></div>
     <p class="remate">Somos lo que somos hoy, por lo bueno y lo malo que hemos vivido.</p>
     <ol>
-      <li><span>01</span><div><h3>Cuéntala en modo víctima</h3><p>Lo malo que viviste este año, tal como lo sentiste. Sin filtro.</p><p><em>«Este año me pasó…»  ·  «No fue justo que…»</em></p></div></li>
-      <li><span>02</span><div><h3>Cuéntala otra vez, desde lo positivo</h3><p>La misma historia, ahora desde lo que te dejó y lo que aprendiste.</p><p><em>«Gracias a eso aprendí…»  ·  «Hoy soy más… porque…»</em></p></div></li>
-      <li><span>03</span><div><h3>La nueva oportunidad para el 2027</h3><p>Lo que esa historia te abre para el año que viene.</p><p><em>«Lo que viví me prepara para…»  ·  «En 2027 voy a…»</em></p></div></li>
+      <li><span>01</span><div><small>Primer sorbo</small><h3>Lo que dejo en 2026</h3><p><em>Una palabra para lo difícil de este año.</em></p></div></li>
+      <li><span>02</span><div><small>Segundo sorbo</small><h3>Lo que me dejó</h3><p><em>Una palabra para lo que aprendí.</em></p></div></li>
+      <li><span>03</span><div><small>Tercer sorbo</small><h3>Lo que me llevo al 2027</h3><p><em>Una palabra para el año que viene.</em></p></div></li>
     </ol>
     <div class="pie"><span>Keisy Jáquez</span><span></span></div>
   </div>
